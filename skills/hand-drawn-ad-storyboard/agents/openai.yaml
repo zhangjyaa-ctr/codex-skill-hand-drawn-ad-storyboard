@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hand Drawn Ad Storyboard"
+  short_description: "Turn ad scripts into hand-drawn short-video storyboard sheets."
+  default_prompt: "Use $hand-drawn-ad-storyboard to adapt my ad script into a hand-drawn short-video storyboard."
